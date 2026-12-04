@@ -674,6 +674,13 @@ footer{padding:56px 0 calc(110px + env(safe-area-inset-bottom,0px));border-top:1
 <script>
 {
 const PREVIEW=false;
+// Envia direto para o CRM do Focus Dock (formulário "consultoria" no Supabase). A chave é a pública (publishable).
+const SB='https://vutnkscslasulytpqfjk.supabase.co',SBK='sb_publishable_uKj5rKMv3VHd55MoZpBZzQ_reC9EMEd';
+const utm=(()=>{const q=new URLSearchParams(location.search),g=(...k)=>k.map(x=>q.get(x)).find(Boolean)||undefined;
+  const u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),adset:g('utm_adset','utm_term'),ad:g('utm_ad','utm_content')};
+  if(!u.source&&q.get('fbclid'))u.source='facebook';if(!u.source&&q.get('gclid'))u.source='google';
+  let v=Object.values(u).some(Boolean)?u:null;try{if(v)sessionStorage.setItem('fp-utm',JSON.stringify(v));else v=JSON.parse(sessionStorage.getItem('fp-utm')||'null')}catch(e){}
+  return ()=>v})();
 const f=document.getElementById('lead'),msg=document.getElementById('msg');
 document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{f.pacote.value='consultoria-'+a.dataset.p}));
 f.telefone.addEventListener('input',function(){const d=this.value.replace(/\D/g,'').slice(0,11);let s=d;if(d.length>2)s='('+d.slice(0,2)+') '+d.slice(2);if(d.length>7)s='('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);this.value=s});
@@ -686,7 +693,9 @@ f.addEventListener('submit',e=>{e.preventDefault();msg.textContent='';
   const btn=f.querySelector('button');btn.disabled=true;btn.textContent='Enviando...';
   const show=()=>{f.classList.add('sent');const r=document.getElementById('ok');r.style.display='block';r.focus()};
   if(PREVIEW){setTimeout(show,500);return}
-  fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome,telefone:tel,instagram:insta,faturamento:pac,origem:'consultoria'})})
+  const lbl=f.pacote.options[f.pacote.selectedIndex].text;
+  const ans={'q_contato.name':nome,'q_contato.phone':tel,'q_insta':insta,'q_pacote':lbl,'__end':'end_consultoria'};
+  fetch(SB+'/rest/v1/rpc/submit_form',{method:'POST',headers:{'Content-Type':'application/json',apikey:SBK,Authorization:'Bearer '+SBK},body:JSON.stringify({p_slug:'consultoria',p_answers:ans,p_utm:utm(),p_source:utm()?(/google/i.test(utm().source||'')?'Google Ads':'Meta Ads'):'Formulário'})})
     .then(r=>{if(!r.ok)throw 0}).then(show)
     .catch(()=>{btn.disabled=false;btn.textContent='Agendar consultoria';msg.textContent='Não foi possível enviar agora. Tente novamente em instantes.'})});
 const dk=document.getElementById('dock'),hero=document.getElementById('topo'),hide=[document.getElementById('investimento'),document.getElementById('agendar')];

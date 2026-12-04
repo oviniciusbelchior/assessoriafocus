@@ -9,6 +9,7 @@ module.exports = async function handler(req, res) {
     instagram: String(b.instagram || '').slice(0, 120),
     faturamento: String(b.faturamento || ''),
     qualificado: b.faturamento !== 'ate-30k',
+    origem: String(b.origem || 'site').slice(0, 40),
     recebidoEm: new Date().toISOString(),
   };
   if (!lead.nome || lead.telefone.length < 10 || !lead.instagram || !lead.faturamento) {

@@ -19,3 +19,6 @@ Empresas e prestadores de serviço que faturam mais de R$30 mil por mês, invest
 
 ## Contato
 Diagnóstico pelo formulário em https://assessoriafocus.vercel.app/#contato
+
+## Consultoria individual
+Consultoria de tráfego pago de 1h30, ao vivo, com Vinicius Belchior, para prestadores de serviço que rodam o próprio tráfego: análise da conta, estratégia, campanha criada junto, gravação, PDF de implementação e 7 dias de suporte no WhatsApp. R$397 (ou 2x de R$198,50) ou pacote de 3 por R$597 (ou 3x de R$199). https://assessoriafocus.vercel.app/consultoria

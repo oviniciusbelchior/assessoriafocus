@@ -81,6 +81,13 @@ h3{font-size:clamp(18px,1.6vw,21px);letter-spacing:-.02em;line-height:1.2}
 .hmain{flex:1;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:56px 64px;width:100%}
 .logo{height:22px;width:auto;margin-bottom:clamp(40px,7vh,72px);opacity:.95}
 .hero h1{font-size:clamp(42px,min(6vw,10.5vh),94px);max-width:14ch;line-height:1;margin:24px 0 24px;font-weight:700;letter-spacing:-.025em}
+@media(min-width:900px){
+.hmain{container-type:inline-size}
+.hero h1{font-size:clamp(40px,min(7.2cqi,10.5vh),92px);max-width:none;white-space:nowrap}
+.hero h1 .ln:first-child{white-space:normal;max-width:9em}
+.hmain>.sub{max-width:min(40ch,50cqi)}
+.hero .f{right:-1%;width:min(42cqi,600px)}
+}
 .hero h1 .ln{display:block}
 .hero h1 .ln:last-child{background:linear-gradient(90deg,#fff 0%,#ffd1b8 55%,var(--or2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero h1 .ln:last-child .pt{-webkit-text-fill-color:var(--or)}

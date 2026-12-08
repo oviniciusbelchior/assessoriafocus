@@ -108,13 +108,14 @@
 .math .off{color:#7fe0a0;font-weight:600;white-space:nowrap}
 .math .eq b{font-family:var(--wide);font-size:22px;letter-spacing:-.03em}
 .save{display:inline-flex;align-self:flex-start;margin-top:14px;font-size:13.5px;font-weight:600;color:#7fe0a0;background:rgba(74,208,122,.1);border:1px solid rgba(74,208,122,.3);padding:6px 12px;border-radius:99px}
+.saves{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.saves .save{margin-top:0}
 .inc{list-style:none;padding:0;display:grid;gap:12px;margin:28px 0 30px}
 .inc li{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start;font-size:15px;color:#ddd6cf}
 .inc svg{width:22px;height:22px}
 .pk .btn{margin-top:auto;width:100%;justify-content:space-between}
 .cmp{color:#ddd6cf;font-size:14.5px;margin-top:14px;max-width:38ch}
 .pnote{text-align:center;color:var(--dim);font-size:14px;margin-top:28px}
-@media(max-width:860px){.cmp{margin-inline:auto}.price{grid-template-columns:1fr;max-width:520px}.pk{text-align:center;align-items:center}.pk .d{margin-inline:auto}.badge{position:static;margin-bottom:16px}.inc{text-align:left}.save{align-self:center}.math{width:100%;text-align:left}}
+@media(max-width:860px){.saves{justify-content:center}.cmp{margin-inline:auto}.price{grid-template-columns:1fr;max-width:520px}.pk{text-align:center;align-items:center}.pk .d{margin-inline:auto}.badge{position:static;margin-bottom:16px}.inc{text-align:left}.save{align-self:center}.math{width:100%;text-align:left}}
 
 /* formulário */
 #agendar .cta-txt h2{max-width:14ch}
@@ -165,13 +166,13 @@
           <li><time>00:50</time><span><b>Campanha no ar</b><span>Criada junto com você, na sua tela.</span></span></li>
           <li><time>01:15</time><span><b>Suas dúvidas</b><span>Tudo o que você quiser perguntar.</span></span></li>
         </ol>
-        <div class="tot"><strong>1h30</strong><small>e mais gravação, PDF e 7 dias de suporte no WhatsApp</small></div>
+        <div class="tot"><strong>1h30</strong><small>e mais gravação, PDF e 30 dias de suporte no WhatsApp</small></div>
       </div>
     </div>
   </div>
   <div class="wrap hnums"><div class="perf">
     <div><strong>1h30</strong><span>ao vivo, individual</span></div>
-    <div><strong>7 dias</strong><span>de suporte no WhatsApp</span></div>
+    <div><strong>30 dias</strong><span>de suporte no WhatsApp</span></div>
     <div><strong>PDF</strong><span>de implementação</span></div>
     <div><strong><em>+</em>6 anos</strong><span>de experiência em tráfego</span></div>
   </div></div>
@@ -228,7 +229,7 @@
     <li class="ms"><span class="L" aria-hidden="true">1</span><h3>Análise</h3><p>Olhamos juntos a sua conta de anúncios, o seu perfil, o seu site ou WhatsApp e o que você já rodou. É aqui que aparece o que está travando.</p><span class="min">00:00 a 00:25</span></li>
     <li class="ms"><span class="L" aria-hidden="true">2</span><h3>Estratégia</h3><p>Montamos o plano para o seu serviço e a sua região, com o fundamento de cada escolha, para você não depender de ninguém depois.</p><span class="min">00:25 a 00:50</span></li>
     <li class="ms"><span class="L" aria-hidden="true">3</span><h3>Implementação</h3><p>Criamos a campanha na prática, junto com você. Ainda não tem conta de anúncios? A gente monta a estrutura com você na sessão.</p><span class="min">00:50 a 01:15</span></li>
-    <li class="ms"><span class="L" aria-hidden="true">4</span><h3>Dúvidas e suporte</h3><p>Espaço aberto para tudo o que você quiser perguntar, e mais 7 dias de acompanhamento no WhatsApp depois da sessão.</p><span class="min">01:15 a 01:30</span></li>
+    <li class="ms"><span class="L" aria-hidden="true">4</span><h3>Dúvidas e suporte</h3><p>Espaço aberto para tudo o que você quiser perguntar, e mais 30 dias de acompanhamento no WhatsApp depois da sessão.</p><span class="min">01:15 a 01:30</span></li>
   </ol>
 </div></section>
 
@@ -253,7 +254,7 @@
   <div class="dgrid">
     <article class="dc w3 glass tilt">{{AR}}<span class="k">GRAVAÇÃO</span><h3>Sessão completa gravada</h3><p>Reassista a consultoria inteira quantas vezes precisar, no seu ritmo, enquanto aplica.</p></article>
     <article class="dc w3 glass tilt">{{AR}}<span class="k">PDF</span><h3>Material de implementação</h3><p>Um passo a passo com tudo o que foi definido na sua sessão, para aplicar sem depender da memória.</p></article>
-    <article class="dc w3 glass tilt">{{AR}}<span class="k">SUPORTE</span><h3>7 dias no WhatsApp</h3><p>Aplicou e travou em algo? A gente continua junto na semana seguinte à consultoria.</p></article>
+    <article class="dc w3 glass tilt">{{AR}}<span class="k">SUPORTE</span><h3>30 dias no WhatsApp</h3><p>Aplicou e travou em algo? A gente continua junto por 30 dias depois da consultoria. No pacote de 3, o suporte é vitalício.</p></article>
     <article class="dc w3 glass tilt">{{AR}}<span class="k">ESTRATÉGIA</span><h3>Plano sob medida</h3><p>Nada de fórmula genérica: a estratégia é construída para o seu serviço, a sua região e o seu momento.</p></article>
   </div>
 </div></section>
@@ -295,7 +296,7 @@
         <li>{{Y}}<span>Estratégia personalizada e campanha criada junto</span></li>
         <li>{{Y}}<span>Gravação completa para reassistir</span></li>
         <li>{{Y}}<span>PDF de implementação passo a passo</span></li>
-        <li>{{Y}}<span>7 dias de suporte no WhatsApp</span></li>
+        <li>{{Y}}<span>30 dias de suporte no WhatsApp</span></li>
       </ul>
       <a class="btn ghost" href="#agendar" data-p="1">Agendar 1 consultoria<span class="arr">{{ARR}}</span></a>
     </article>
@@ -309,7 +310,7 @@
         <div class="eq"><span>Você paga</span><b>R$597</b></div>
       </div>
       <p class="per">ou 3x de R$199</p>
-      <span class="save">Menos de R$200 por sessão</span>
+      <div class="saves"><span class="save">Menos de R$200 por sessão</span><span class="save">Suporte vitalício</span></div>
       <p class="cmp">Mais barato que muito curso por aí que não te dá prática nenhuma. Aqui a campanha sai do papel com você.</p>
       <ul class="inc">
         <li>{{Y}}<span>Três sessões de 1h30 ao vivo</span></li>
@@ -317,7 +318,7 @@
         <li>{{Y}}<span>2ª: leitura dos primeiros números e ajustes</span></li>
         <li>{{Y}}<span>3ª: otimização e próximos passos para escalar</span></li>
         <li>{{Y}}<span>Gravação das três sessões e PDF de implementação</span></li>
-        <li>{{Y}}<span>7 dias de suporte no WhatsApp</span></li>
+        <li>{{Y}}<span><b>Suporte vitalício no WhatsApp</b></span></li>
       </ul>
       <a class="btn" href="#agendar" data-p="3">Agendar 3 consultorias<span class="arr">{{ARR}}</span></a>
     </article>
@@ -333,8 +334,8 @@
     <details><summary>Funciona para o meu tipo de serviço?<i>{{PLUS}}</i></summary><p>A consultoria é pensada para prestadores de serviço e negócios locais: clínicas, escritórios, reformas, climatização, estética, eventos, serviços técnicos e afins. Na dúvida, envie seus dados no formulário e a gente conversa antes de marcar.</p></details>
     <details><summary>Dá para parcelar?<i>{{PLUS}}</i></summary><p>Sim. Uma consultoria sai por R$397 ou 2x de R$198,50, e o pacote de 3 sai por R$597 ou 3x de R$199.</p></details>
     <details><summary>Quanto tempo dura e como eu agendo?<i>{{PLUS}}</i></summary><p>Cada sessão dura 1h30, por chamada de vídeo. Você preenche o formulário abaixo e a gente te chama no WhatsApp para marcar o melhor horário.</p></details>
-    <details><summary>Como funciona o pacote de 3 consultorias?<i>{{PLUS}}</i></summary><p>São três sessões de 1h30 por R$597 no total, que você pode dividir em até 3x de R$199. Separadas, sairiam por R$1.191 (3 x R$397): você economiza R$594. O ideal é marcar as sessões conforme for aplicando, para revisar os números e ajustar a campanha com você.</p></details>
-    <details><summary>Vou conseguir aplicar sozinho depois?<i>{{PLUS}}</i></summary><p>Esse é o ponto. A gente explica o fundamento de cada decisão, você recebe o PDF de implementação e tem 7 dias de suporte enquanto aplica. A ideia é te deixar independente, não dependente.</p></details>
+    <details><summary>Como funciona o pacote de 3 consultorias?<i>{{PLUS}}</i></summary><p>São três sessões de 1h30 por R$597 no total, que você pode dividir em até 3x de R$199. Separadas, sairiam por R$1.191 (3 x R$397): você economiza R$594 e ainda ganha suporte vitalício no WhatsApp. O ideal é marcar as sessões conforme for aplicando, para revisar os números e ajustar a campanha com você.</p></details>
+    <details><summary>Vou conseguir aplicar sozinho depois?<i>{{PLUS}}</i></summary><p>Esse é o ponto. A gente explica o fundamento de cada decisão, você recebe o PDF de implementação e tem 30 dias de suporte no WhatsApp enquanto aplica (no pacote de 3, o suporte é vitalício). A ideia é te deixar independente, não dependente.</p></details>
     <details><summary>Qual a diferença para a assessoria da Focus?<i>{{PLUS}}</i></summary><p>Na consultoria, você aprende e executa com o nosso direcionamento. Na <a href="/">assessoria</a>, a Focus cuida do tráfego por você, para empresas que faturam acima de R$30 mil por mês.</p></details>
   </div>
 </div></section>
@@ -349,7 +350,7 @@
         <ul class="pts">
           <li>{{Y}}<span>Ao vivo, com o Vinicius.</span></li>
           <li>{{Y}}<span>Campanha criada junto com você.</span></li>
-          <li>{{Y}}<span>Gravação, PDF e 7 dias de suporte.</span></li>
+          <li>{{Y}}<span>Gravação, PDF e 30 dias de suporte.</span></li>
         </ul>
         <p class="next">Depois do envio, a gente te chama no WhatsApp para marcar.</p>
       </div>

@@ -397,8 +397,8 @@ el.addEventListener('pointerleave',function(){el.classList.remove('on');el.style
 </script>
 <script>
 (function(){
-var card=document.getElementById('vcard'),cv=card.querySelector('video'),m=document.getElementById('vmod'),fv=document.getElementById('vfull'),x=document.getElementById('vx'),open=false,seen=false,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function play(){if(!open&&seen&&!calm){var p=cv.play();if(p&&p.catch)p.catch(function(){})}}
+var card=document.getElementById('vcard'),cv=card.querySelector('video'),m=document.getElementById('vmod'),fv=document.getElementById('vfull'),x=document.getElementById('vx'),open=false,seen=false;
+function play(){if(!open&&seen){var p=cv.play();if(p&&p.catch)p.catch(function(){})}}
 new IntersectionObserver(function(es){es.forEach(function(e){seen=e.isIntersecting;if(seen&&!cv.src){cv.src=cv.dataset.src;cv.preload='auto'}seen?play():cv.pause()})},{rootMargin:'200px 0px'}).observe(card);
 function show(){if(!fv.src)fv.src=cv.dataset.src;open=true;cv.pause();m.hidden=false;requestAnimationFrame(function(){m.classList.add('on')});document.documentElement.style.overflow='hidden';try{fv.currentTime=0}catch(e){}fv.muted=false;var p=fv.play();if(p&&p.catch)p.catch(function(){});x.focus()}
 function hide(){if(!open)return;open=false;fv.pause();m.classList.remove('on');document.documentElement.style.overflow='';setTimeout(function(){if(!open)m.hidden=true},260);card.focus({preventScroll:true});play()}

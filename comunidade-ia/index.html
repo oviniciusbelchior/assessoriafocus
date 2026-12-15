@@ -214,6 +214,25 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 @media (max-width:899px){.links{display:none}.offer,.two,.bio{grid-template-columns:1fr}.bio{text-align:center;justify-items:center}.ph{max-width:420px;width:100%}.bio .sub{margin-inline:auto}.head{text-align:center}.head h2,.head .sub{margin-inline:auto}.vs{grid-template-columns:1fr}.vs .to{justify-self:center;rotate:90deg}}
 @media (max-width:760px){.perf{grid-template-columns:1fr 1fr}.perf>div{padding:22px 10px}.perf>div:nth-child(3){border-left:0}.perf>div:nth-child(n+3){border-top:1px solid var(--line)}.mgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){h2{font-size:clamp(28px,8vw,36px)}section{padding-block:72px}.hero h1{font-size:clamp(36px,10.4vw,46px)}.hbtns .btn{width:100%;justify-content:space-between}.btn.sm{font-size:13px;padding-left:14px;gap:8px;min-height:42px}.navin .logo{height:15px}.mgrid{grid-template-columns:1fr}.ms,.pc,.shot{text-align:center}.pc .ic{margin-inline:auto}.bn{grid-template-columns:1fr}.faq summary{text-align:left;font-size:15.5px}.faq details p{padding-right:0}.fg{flex-direction:column;text-align:center}}
+.pc .now{margin-top:22px;padding-top:20px;border-top:1px dashed rgba(23,19,17,.16)}
+.pc small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8a837c;margin-bottom:10px}
+.pc .loose{display:flex;flex-wrap:wrap;gap:7px}
+.pc .loose span{padding:5px 11px;border-radius:99px;border:1px dashed rgba(23,19,17,.28);background:var(--paper);font-size:13px;font-weight:500;color:var(--pmute)}
+.pc .loose span:nth-child(odd){rotate:-1.5deg}.pc .loose span:nth-child(3n){rotate:1.5deg}
+.pc .flow{margin-top:18px;background:var(--dark);border-radius:16px;padding:20px 18px;color:var(--ink);text-align:left}
+.pc .flow small{color:#bfb7af}.pc .flow small .hl{background:linear-gradient(90deg,#fff 0%,#ffd1b8 40%,#ff7a33);-webkit-background-clip:text;background-clip:text}
+.pc .flow ol{list-style:none;padding:0;margin:0;display:grid;gap:12px;position:relative}
+.pc .flow ol::before{content:"";position:absolute;left:12px;top:12px;bottom:12px;width:2px;background:rgba(238,91,22,.35)}
+.pc .flow li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start;position:relative}
+.pc .flow .n{width:26px;height:26px;border-radius:50%;background:var(--or);color:#fff;font-size:12.5px;font-weight:700;display:grid;place-items:center;box-shadow:0 0 0 4px var(--dark)}
+.pc .flow b{display:block;font-size:14.5px;font-weight:600;line-height:1.35;color:#f6f3ef}
+.pc .flow em{display:inline-block;margin-top:6px;font-style:normal;font-size:11.5px;font-weight:600;color:#ff9a5c;padding:3px 9px;border-radius:99px;border:1px solid rgba(238,91,22,.45);background:rgba(238,91,22,.12)}
+.dk .vs .bad{background:rgba(255,255,255,.03);border:1px dashed var(--line2)}
+.dk .vs .bad h3{color:#cfc8c1}.dk .vs .bad li{color:var(--mute)}.dk .vs .no{color:#8a837c}
+.dk .vs .good{background:linear-gradient(160deg,#241b16,#171311 60%);border:1px solid rgba(238,91,22,.55);box-shadow:0 30px 70px -30px rgba(238,91,22,.6)}
+.vs li{white-space:nowrap}
+@media (max-width:600px){.pc{padding:30px 18px}.pc .loose{justify-content:center}.vs .bad,.vs .good{padding-inline:20px}.vs li{font-size:14.5px}}
+@media (max-width:360px){.vs li{font-size:13.5px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .vslot{position:relative;display:block;width:100%;padding:0;border:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}.vslot video{display:block}.shot .vplay{position:absolute;left:50%;bottom:12px;translate:-50% 0;margin:0;display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:99px;background:var(--or);color:#fff;font-size:12.5px;font-weight:600;white-space:nowrap;box-shadow:0 10px 30px -10px rgba(238,91,22,.8);transition:transform .25s}.vplay i{width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.18);display:grid;place-items:center}.vplay svg{margin-left:2px}.shot .vslot:hover .vplay{transform:scale(1.05)}.vslot:focus-visible{outline:2px solid var(--or);outline-offset:3px}.vmod{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(8,6,5,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.vmod.on{opacity:1;visibility:visible}.vbox{position:relative;height:min(86svh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}.vbox video{width:100%;height:100%;display:block;object-fit:contain;background:#000}.vx{position:absolute;top:10px;right:10px;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer}.vx:hover{background:var(--or)}@media (max-width:600px){.shot .vplay{font-size:11.5px;gap:6px;padding:4px 10px 4px 4px;bottom:8px}.vplay i{width:24px;height:24px}}
 </style>
@@ -247,28 +266,28 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 <section id="para-quem"><div class="wrap">
 <div class="head rv"><span class="tag">Pra quem é</span><h2>Dois perfis, o mesmo <span class="hl">atalho</span><span class="pt">.</span></h2></div>
 <div class="two">
-<article class="pc rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><span class="k">EMPRESÁRIO</span><h3>Rode as próprias campanhas sem depender de agência.</h3><p>Você paga R$ 1.500 a R$ 2.000 por mês para alguém fazer o que o Claude ajuda você a montar sozinho: página, rastreamento, criativos e anúncios. Aprenda o processo uma vez e tenha controle do seu dinheiro.</p></article>
-<article class="pc rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><span class="k">GESTOR DE TRÁFEGO</span><h3>Atenda mais clientes com a mesma equipe: você.</h3><p>Entregue conteúdo, páginas e anúncios em uma fração do tempo. Mais clientes por mês, menos horas por cliente e mais margem no bolso.</p></article>
+<article class="pc rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><span class="k">EMPRESÁRIO</span><h3>Rode as próprias campanhas sem depender de agência.</h3><p>Você paga R$ 1.500 a R$ 2.000 por mês para alguém fazer o que o Claude ajuda você a montar sozinho. Aprenda o processo uma vez e tenha controle do seu dinheiro.</p><div class="now"><small>Hoje, na mão</small><div class="loose"><span>Agência todo mês</span><span>Designer</span><span>Editor de vídeo</span><span>Página</span><span>Tags</span><span>Copy</span><span>Métricas</span></div></div><div class="flow"><small>Com o processo no <span class="hl">Claude</span></small><ol><li><span class="n">1</span><div><b>Claude configurado com o contexto do seu negócio</b><em>Módulo 00</em></div></li><li><span class="n">2</span><div><b>Vídeos e Reels para anunciar, sem editor</b><em>Módulo 01</em></div></li><li><span class="n">3</span><div><b>Carrosséis e imagens com a sua identidade visual</b><em>Módulo 02</em></div></li><li><span class="n">4</span><div><b>Landing page no ar, com conversões medidas no Google e no Meta</b><em>Módulo 03</em></div></li><li><span class="n">5</span><div><b>Anúncios para testar e leitura das métricas antes de investir mais</b><em>Módulo 04</em></div></li></ol></div></article>
+<article class="pc rv"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><span class="k">GESTOR DE TRÁFEGO</span><h3>Atenda mais clientes com a mesma equipe: você.</h3><p>Entregue conteúdo, páginas e anúncios em uma fração do tempo. Mais clientes por mês, menos horas por cliente e mais margem no bolso.</p><div class="now"><small>Hoje, na mão</small><div class="loose"><span>Briefing</span><span>Roteiro</span><span>Criativos</span><span>Página</span><span>Tags</span><span>Variações</span><span>Análise</span></div></div><div class="flow"><small>Com o processo no <span class="hl">Claude</span></small><ol><li><span class="n">1</span><div><b>Um projeto no Claude por cliente, com o contexto do negócio</b><em>Módulo 00</em></div></li><li><span class="n">2</span><div><b>Roteiro e vídeo curto de cada cliente a partir do briefing</b><em>Módulo 01</em></div></li><li><span class="n">3</span><div><b>Social media do cliente, do briefing ao post pronto</b><em>Módulo 02</em></div></li><li><span class="n">4</span><div><b>Página e rastreamento no Google Ads e no Meta Ads</b><em>Módulo 03</em></div></li><li><span class="n">5</span><div><b>Variações de anúncio e análise com o próximo passo</b><em>Módulo 04</em></div></li></ol></div></article>
 </div>
 </div></section>
 
-<section class="white"><div class="wrap">
-<div class="head rv"><span class="tag">A rotina de hoje</span><h2>Cliente novo, <span class="hl">mesma maratona</span><span class="pt">.</span></h2></div>
+<section class="dk glow" id="rotina"><div class="wrap">
+<div class="head rv"><span class="tag"><i></i>A rotina de hoje</span><h2>Cliente novo, <span class="hl">mesma maratona</span><span class="pt">.</span></h2></div>
 <div class="vs">
 <div class="bad rv"><h3>Sem processo</h3><ul>
-<li><span class="no">✕</span>Página feita do zero, dias até ir ao ar</li>
-<li><span class="no">✕</span>Tags e conversões configuradas na tentativa e erro</li>
-<li><span class="no">✕</span>Criativo depende de designer e editor de vídeo</li>
-<li><span class="no">✕</span>Copy de anúncio escrita no improviso</li>
-<li><span class="no">✕</span>Otimização no feeling, sem leitura dos dados</li>
+<li><span class="no">✕</span>Página do zero, dias para subir</li>
+<li><span class="no">✕</span>Tags na tentativa e erro</li>
+<li><span class="no">✕</span>Criativo à espera do designer</li>
+<li><span class="no">✕</span>Copy de anúncio no improviso</li>
+<li><span class="no">✕</span>Otimização no feeling</li>
 </ul></div>
 <div class="to rv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
 <div class="good rv"><h3>Com o <span class="hl">Claude</span></h3><ul>
-<li><span class="yes">✓</span>Landing page pronta e publicada no mesmo dia</li>
-<li><span class="yes">✓</span>Rastreamento de conversões com passo a passo guiado</li>
-<li><span class="yes">✓</span>Vídeos, carrosséis e imagens a partir de um briefing</li>
-<li><span class="yes">✓</span>Anúncios com variações prontas para testar</li>
-<li><span class="yes">✓</span>Análise das campanhas com próximos passos claros</li>
+<li><span class="yes">✓</span>Página no ar no mesmo dia</li>
+<li><span class="yes">✓</span>Rastreamento passo a passo</li>
+<li><span class="yes">✓</span>Criativos a partir do briefing</li>
+<li><span class="yes">✓</span>Variações prontas para testar</li>
+<li><span class="yes">✓</span>Decisão com base nos dados</li>
 </ul></div>
 </div>
 </div></section>

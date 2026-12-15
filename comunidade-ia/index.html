@@ -190,6 +190,7 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 @media (max-width:760px){.perf{grid-template-columns:1fr 1fr}.perf>div{padding:22px 10px}.perf>div:nth-child(3){border-left:0}.perf>div:nth-child(n+3){border-top:1px solid var(--line)}.mgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){h2{font-size:clamp(28px,8vw,36px)}section{padding-block:72px}.hero h1{font-size:clamp(36px,10.4vw,46px)}.hbtns .btn{width:100%;justify-content:space-between}.btn.sm{font-size:13px;padding-left:14px;gap:8px;min-height:42px}.navin .logo{height:15px}.mgrid{grid-template-columns:1fr}.ms,.pc,.shot{text-align:center}.pc .ic{margin-inline:auto}.bn{grid-template-columns:1fr}.faq summary{text-align:left;font-size:15.5px}.faq details p{padding-right:0}.fg{flex-direction:column;text-align:center}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.vslot{position:relative;display:block;width:100%;padding:0;border:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}.vslot video{display:block}.shot .vplay{position:absolute;left:50%;bottom:12px;translate:-50% 0;margin:0;display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:99px;background:var(--or);color:#fff;font-size:12.5px;font-weight:600;white-space:nowrap;box-shadow:0 10px 30px -10px rgba(238,91,22,.8);transition:transform .25s}.vplay i{width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.18);display:grid;place-items:center}.vplay svg{margin-left:2px}.shot .vslot:hover .vplay{transform:scale(1.05)}.vslot:focus-visible{outline:2px solid var(--or);outline-offset:3px}.vmod{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:rgba(8,6,5,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.vmod.on{opacity:1;visibility:visible}.vbox{position:relative;height:min(86svh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}.vbox video{width:100%;height:100%;display:block;object-fit:contain;background:#000}.vx{position:absolute;top:10px;right:10px;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;cursor:pointer}.vx:hover{background:var(--or)}@media (max-width:600px){.shot .vplay{font-size:11.5px;gap:6px;padding:4px 10px 4px 4px;bottom:8px}.vplay i{width:24px;height:24px}}
 </style>
 </head>
 <body>
@@ -250,7 +251,7 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 <section id="pratica"><div class="wrap">
 <div class="head rv"><span class="tag"><i></i>Veja na prática</span><h2>Feito com o Claude, no ar <span class="hl">de verdade</span><span class="pt">.</span></h2><p class="sub">Exemplos reais do meu perfil e dos meus clientes, criados com o mesmo processo que você vai aprender.</p></div>
 <div class="shots">
-<div class="shot rv"><div class="slot" data-trocar="midia">Vídeo / Reels</div><b>Vídeos</b><span>Reels e vídeos para anúncio</span></div>
+<div class="shot rv"><button type="button" class="slot vslot" id="vcard" aria-label="Assistir ao vídeo com som"><video muted loop playsinline preload="none" poster="poster.jpg" data-src="video.mp4" aria-hidden="true" tabindex="-1"></video><span class="vplay"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></i>Assistir com som</span></button><b>Vídeos</b><span>Reels e vídeos para anúncio</span></div>
 <div class="shot rv"><div class="slot" data-trocar="midia">Carrossel</div><b>Carrosséis e imagens</b><span>Social media pronto para postar</span></div>
 <div class="shot rv"><div class="slot" data-trocar="midia">Landing page</div><b>Landing pages</b><span>Com rastreamento de conversão</span></div>
 <div class="shot rv"><div class="slot" data-trocar="midia">Anúncio</div><b>Anúncios</b><span>Criativos e copies para testar</span></div>
@@ -355,6 +356,8 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 
 <div class="dock" id="dock"><span>Tráfego Pago com Claude Code<br><b style="color:#fff">R$ 67 no lançamento</b></span><a class="btn" href="#oferta">Garantir vaga<span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
 
+<div class="vmod" id="vmod" role="dialog" aria-modal="true" aria-label="Vídeo" hidden><div class="vbox"><button type="button" class="vx" id="vx" aria-label="Fechar vídeo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><video id="vfull" controls playsinline preload="none" poster="poster.jpg"></video></div></div>
+
 <script>
 (function(){
 var dk=document.getElementById('dock'),vis=new Map();
@@ -365,6 +368,18 @@ document.querySelectorAll('.tilt').forEach(function(el){
 el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.classList.add('on');el.style.setProperty('--rx',((.5-y)*6).toFixed(2)+'deg');el.style.setProperty('--ry',((x-.5)*8).toFixed(2)+'deg');el.style.setProperty('--mx',(x*100).toFixed(1)+'%');el.style.setProperty('--my',(y*100).toFixed(1)+'%')});
 el.addEventListener('pointerleave',function(){el.classList.remove('on');el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')});
 });}
+})();
+</script>
+<script>
+(function(){
+var card=document.getElementById('vcard'),cv=card.querySelector('video'),m=document.getElementById('vmod'),fv=document.getElementById('vfull'),x=document.getElementById('vx'),open=false,seen=false,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function play(){if(!open&&seen&&!calm){var p=cv.play();if(p&&p.catch)p.catch(function(){})}}
+new IntersectionObserver(function(es){es.forEach(function(e){seen=e.isIntersecting;if(seen&&!cv.src){cv.src=cv.dataset.src;cv.preload='auto'}seen?play():cv.pause()})},{rootMargin:'200px 0px'}).observe(card);
+function show(){if(!fv.src)fv.src=cv.dataset.src;open=true;cv.pause();m.hidden=false;requestAnimationFrame(function(){m.classList.add('on')});document.documentElement.style.overflow='hidden';try{fv.currentTime=0}catch(e){}fv.muted=false;var p=fv.play();if(p&&p.catch)p.catch(function(){});x.focus()}
+function hide(){if(!open)return;open=false;fv.pause();m.classList.remove('on');document.documentElement.style.overflow='';setTimeout(function(){if(!open)m.hidden=true},260);card.focus({preventScroll:true});play()}
+card.addEventListener('click',show);x.addEventListener('click',hide);
+m.addEventListener('click',function(e){if(e.target===m)hide()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
 })();
 </script>
 </body>

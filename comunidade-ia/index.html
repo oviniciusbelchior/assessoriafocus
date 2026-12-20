@@ -150,10 +150,10 @@ p,li{text-wrap:pretty}
 .bill .d{color:var(--pmute);font-size:14.5px;margin-top:6px}
 .bill .row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--pline);font-size:15.5px}
 .bill .row:first-of-type{margin-top:18px}
-.bill .row b{white-space:nowrap}
+.bill .row span{flex:1}.bill .row b{white-space:nowrap;flex:none}
 .bill .tot{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:22px;margin-top:auto}
-.bill .tot span{font-weight:600;font-size:18px}
-.bill .tot s{font-family:var(--wide);font-weight:700;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.04em;color:#a39a92;text-decoration-color:var(--or);text-decoration-thickness:3px}
+.bill .tot span{font-weight:600;font-size:18px;white-space:nowrap}
+.bill .tot s{font-family:var(--wide);font-weight:700;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.04em;color:#a39a92;text-decoration-color:var(--or);text-decoration-thickness:3px;white-space:nowrap}
 .pk{position:relative;overflow:hidden;border-radius:26px;padding:clamp(28px,3.5vw,40px);background:radial-gradient(90% 70% at 50% 0%,rgba(238,91,22,.28),transparent 60%),#100c0a;color:var(--ink);border:1px solid rgba(238,91,22,.5);box-shadow:0 30px 80px -40px rgba(238,91,22,.6);display:flex;flex-direction:column}
 .pk>*{position:relative;z-index:3}
 .badge{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;background:var(--or);color:#fff;padding:6px 12px;border-radius:99px}
@@ -164,6 +164,12 @@ p,li{text-wrap:pretty}
 .save{display:inline-flex;align-self:flex-start;margin-top:16px;font-size:13.5px;font-weight:600;color:#7fe0a0;background:rgba(74,208,122,.1);border:1px solid rgba(74,208,122,.3);padding:6px 12px;border-radius:99px}
 .inc{list-style:none;padding:0;display:grid;gap:12px;margin:24px 0 28px}
 .inc li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:15px;color:#ddd6cf}
+.bon{margin:0 0 28px;padding:18px;border-radius:18px;background:rgba(238,91,22,.08);border:1px solid rgba(238,91,22,.3);text-align:left}
+.bon small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--or2);margin-bottom:12px}
+.bon ul{list-style:none;padding:0;display:grid;gap:12px}
+.bon li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14.5px;line-height:1.45;color:#ddd6cf}
+.bon li b{color:#fff;font-weight:600}
+.bt{font-size:10px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--or);padding:3px 7px;border-radius:99px;margin-top:2px}
 .pk .btn{margin-top:auto;width:100%;justify-content:space-between}
 .fine{color:var(--dim);font-size:13px;text-align:center;margin-top:14px}
 /* fit */
@@ -367,26 +373,35 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 <div class="head rv"><span class="tag">Faça a conta</span><h2>Quanto custa <span class="hl">terceirizar</span> tudo isso<span class="pt">.</span></h2></div>
 <div class="offer">
 <div class="bill rv">
-<h3>Contratando fora</h3>
-<p class="d">Valores médios de mercado para pequenas empresas.</p>
-<div class="row"><span>Agência de tráfego</span><b>R$ 2.000/mês</b></div>
-<div class="row"><span>Social media (vídeos e carrosséis)</span><b>R$ 1.200/mês</b></div>
-<div class="row"><span>Landing page com rastreamento</span><b>R$ 1.500</b></div>
-<div class="row"><span>Designer para criativos de anúncio</span><b>R$ 800/mês</b></div>
-<div class="tot"><span>Só no primeiro mês</span><s>R$ 5.500</s></div>
+<h3>Montando do jeito tradicional</h3>
+<p class="d">Valores médios de mercado.</p>
+<div class="row"><span>Outros cursos de tráfego e IA do mercado</span><b>R$ 297</b></div>
+<div class="row"><span>Assinar um monte de IA (vídeo, imagem, voz, texto)</span><b>R$ 400/mês</b></div>
+<div class="row"><span>Designer para criativos e carrosséis</span><b>R$ 800/mês</b></div>
+<div class="row"><span>Web designer para landing page</span><b>R$ 1.500/página</b></div>
+<div class="tot"><span>Só no primeiro mês</span><s>R$ 2.997</s></div>
 </div>
 <article class="pk tilt rv">
 <span class="badge">PREÇO DE LANÇAMENTO</span>
 <p class="was">De <s>R$ 197</s> por apenas</p>
 <p class="amt"><small>R$</small>67</p>
 <p class="per">à vista, ou 3x de R$ 22,35 no cartão</p>
-<span class="save">Menos de 5% de um mês de agência</span>
+<span class="save">Economize mais de R$ 2.900</span>
 <ul class="inc">
 <li><span class="yes">✓</span>5 módulos práticos, do zero às entregas</li>
 <li><span class="yes">✓</span>Vídeos, carrosséis, landing pages e anúncios</li>
 <li><span class="yes">✓</span>Acesso imediato, no seu ritmo</li>
 <li><span class="yes">✓</span>7 dias de garantia incondicional</li>
 </ul>
+<div class="bon">
+<small>Bônus da comunidade</small>
+<ul>
+<li><span class="bt">BÔNUS</span><span><b>Call mensal ao vivo</b> para tirar dúvidas com o Vinicius</span></li>
+<li><span class="bt">BÔNUS</span><span><b>Claude em conjunto:</b> a gente constrói junto, na tela, ao vivo</span></li>
+<li><span class="bt">BÔNUS</span><span><b>Grupo de networking no WhatsApp</b> com gestores e empresários</span></li>
+<li><span class="bt">BÔNUS</span><span><b>Melhorias contínuas:</b> novas aulas sempre que a construção de vídeos, carrosséis, páginas e anúncios evoluir</span></li>
+</ul>
+</div>
 <a class="btn" href="https://checkout.wiven.com.br/checkout/cmrut6p4h0f5w01orqfh69tec?offer=SG9EOMR&amp;code=direct" data-checkout>Quero garantir minha vaga<span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </article>
 </div>

@@ -170,6 +170,14 @@ p,li{text-wrap:pretty}
 .bon li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14.5px;line-height:1.45;color:#ddd6cf}
 .bon li b{color:#fff;font-weight:600}
 .bt{font-size:10px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--or);padding:3px 7px;border-radius:99px;margin-top:2px}
+.bonx{display:none;margin-top:20px;border-radius:26px;padding:28px clamp(26px,3.5vw,40px);background:radial-gradient(70% 120% at 0% 0%,rgba(238,91,22,.22),transparent 60%),#100c0a;color:var(--ink);border:1px solid rgba(238,91,22,.35)}
+.bx-h{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.bx-h p{color:var(--mute);font-size:15px}
+.bx-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.bx{border-radius:16px;padding:18px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.bx b{display:block;font-family:var(--wide);font-size:17px;font-weight:700;letter-spacing:-.01em;color:#fff}
+.bx b::before{content:"+";color:var(--or2);margin-right:6px}
+.bx span{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:#bfb7af}
+@media (min-width:900px){.bon-m{display:none}.bonx{display:block}.bill .row{padding:13px 0}.bill .tot{margin-top:0;padding-top:18px}.bill{justify-content:center}.inc{margin:20px 0 24px}}
 .pk .btn{margin-top:auto;width:100%;justify-content:space-between}
 .fine{color:var(--dim);font-size:13px;text-align:center;margin-top:14px}
 /* fit */
@@ -393,7 +401,7 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 <li><span class="yes">✓</span>Acesso imediato, no seu ritmo</li>
 <li><span class="yes">✓</span>7 dias de garantia incondicional</li>
 </ul>
-<div class="bon">
+<div class="bon bon-m">
 <small>Bônus da comunidade</small>
 <ul>
 <li><span class="bt">BÔNUS</span><span><b>Call mensal ao vivo</b> para tirar dúvidas com o Vinicius</span></li>
@@ -404,6 +412,15 @@ footer{background:var(--bg);color:var(--mute);padding:40px 0 calc(110px + env(sa
 </div>
 <a class="btn" href="https://checkout.wiven.com.br/checkout/cmrut6p4h0f5w01orqfh69tec?offer=SG9EOMR&amp;code=direct" data-checkout>Quero garantir minha vaga<span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </article>
+</div>
+<div class="bonx rv">
+<div class="bx-h"><span class="badge">BÔNUS DA COMUNIDADE</span><p>Junto com o curso, você entra na comunidade e leva:</p></div>
+<div class="bx-g">
+<div class="bx"><b>Call mensal ao vivo</b><span>Para tirar dúvidas direto com o Vinicius.</span></div>
+<div class="bx"><b>Claude em conjunto</b><span>A gente constrói junto, na tela, ao vivo.</span></div>
+<div class="bx"><b>Networking no WhatsApp</b><span>Grupo com gestores de tráfego e empresários.</span></div>
+<div class="bx"><b>Melhorias contínuas</b><span>Novas aulas sempre que a construção de vídeos, carrosséis, páginas e anúncios evoluir.</span></div>
+</div>
 </div>
 <p class="fine">Pagamento seguro. Se não gostar, devolvemos 100% em até 7 dias.</p>
 </div></section>
